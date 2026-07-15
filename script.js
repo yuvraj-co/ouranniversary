@@ -1,0 +1,1 @@
+const t='I made this tiny little place just to remind you how thankful I am that you are in my life.';let i=0;const p=document.getElementById('typing');(function w(){if(i<t.length){p.textContent+=t[i++];setTimeout(w,35)}})();document.getElementById('btn').onclick=()=>{document.getElementById('letter').classList.remove('hidden');};
